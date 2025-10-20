@@ -1,10 +1,10 @@
 
-1. C Programming fundamentals
-2. Variables and Values
-3. Operators and Math
-4. Decisions and Loops
-5. Functions
-6. Arrays and Strcutures
-7. Characters and Strings
-8. Pointers
-9. Files and the Operating System
+1. [C Programming fundamentals](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/C-Programming-fundamentals)
+2. [Variables and Values](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Variables-and-Values)
+3. [Operators and Math](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Operators-and-Math)
+4. [Decisions and Loops](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Decisions-and-Loops)
+5. [Functions](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Functions)
+6. [Arrays and Structures](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Arrays-and-Structures)
+7. [Characters and Strings](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Characters-and-Strings)
+8. [Pointers](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Pointers)
+9. [Files and the Operating System](https://github.com/RicardoSysTest/100Days_Of_C_Languajes/wiki/Files-and-the-Operating-System)
